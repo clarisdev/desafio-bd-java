@@ -72,7 +72,7 @@ public class Animal implements InteracaoAnimal {
         boolean p1Pode = animal.podeSerAdotadoPor(p1);
         boolean p2Pode = animal.podeSerAdotadoPor(p2);
 
-        System.out.println("\n🐾 " + animal.getNome() + " (" + animal.getEspecie() + "):");
+        System.out.println("\n " + animal.getNome() + " (" + animal.getEspecie() + "):");
 
         if (p1Pode && p2Pode) {
             if (animal.getEspecie().equalsIgnoreCase("gato")) {
